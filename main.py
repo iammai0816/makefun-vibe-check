@@ -8,9 +8,9 @@ produces the same single line, byte for byte.
 import os
 
 ENTRY = (
-    "My codebase is a Python file that prints one sentence, "
-    "a README full of badges for a $2 bounty, "
-    "and a commit history of me rewording that sentence."
+    "Built in under an hour against an eleven o'clock deadline, "
+    "this repo smells of cold coffee and a commit message "
+    "typed with one eye on the clock."
 )
 
 
